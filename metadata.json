@@ -1,0 +1,6 @@
+{
+  "name": "Ahmed Community Connect",
+  "description": "A modern community service and public welfare platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
